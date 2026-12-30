@@ -1,0 +1,63 @@
+#!/bin/bash
+                       
+n=True
+clear
+while (n==True); do
+for i in {0..255};do
+	k=$"\e[38;5;${i}m*\e[0m"
+	l=$"\e[38;5;$((i+1))m|\e[0m"
+	m=$"\e[38;5;$((i+2))m| \e[0m"
+	n=$"\e[38;5;$((i+4))m_ \e[0m"
+	o=$"\e[38;5;$((i+3))m| \e[0m"
+	p=$"\e[38;5;$((i+5))m_ \e[0m"
+	s="
+                                                     $l$l                             
+                                                    $l $k$l                           
+                                                   $l$k $k $l                         
+                                                  $l$k $k $k $l                       
+                                                 $l$k $k $k $k $l                     
+                                                $l$k $k $k $k $k $l                   
+                                               $l$k $k $k $k $k $k $l                 
+                                              $l$k $k $k $k $k $k $k $l               
+                                             $l $n$n$n$n$n$n$n $l
+                                                     $o$o
+                                                     $o$o
+                                                     $o$o
+		                                     $n$n
+
+
+	$n$n$n    $n$n$n$n   $n$n$n$n $n$n$n$n 
+	$l  $l  $l  $o         $l      $l $l      $l $m      $m           
+	$l  $l  $l  $o         $l$n$n$n$l $l$n$n$n$l $m$n$n$n$m
+	$l  $l  $l  $o$n$n$n$n $l      $l $l      $l     $m      
+	$l  $l  $l  $o         $l      $l $l      $l     $m      
+	$l  $l  $l  $o$n$n$n$n $l      $l $l      $l     $m      
+	
+	  $n$n$n$n           $n$n$n$n $n$n$n$n$n $n$n$n$n$n $n$n$n$n$n $n $n$n $n$n $n$n$n$n$n $n$n$n                    
+	$l         $l      $l  $l      $l     $o     $l              $l       $l  $l  $l $l        $l $l                        
+	$l         $l$n$n$n$l  $l$n$n$n$l     $o     $l              $l       $l  $l  $l $l        $l $l                     
+	$l         $l      $l  $l      $l     $o     $l$n$n$n$n      $l       $l  $l  $l $l$n$n$n$n$l $l$n$n$n$n              
+	$l         $l      $l  $l      $l     $o             $l      $l       $l  $l  $l $l        $l         $l              
+	$l$n$n$n$n $l      $l  $l      $l $n$n$o$n$n $n$n$n$n$l      $l       $l  $l  $l $l        $l $n$n$n$n$n
+	 
+	
+	              $n$n$n$n  $n$n$n$n  $n$n$n$n    
+	$l         $l  $l      $l  $l      $l  $l      $l  $l      $l      
+	$l$n$n$n$n $l  $l$n$n$n$l  $l$n$n$n$l  $l$n$n$n$l  $l$n$n$n$l         
+	$l         $l  $l      $l  $l         $l            $l                   
+	$l         $l  $l      $l  $l         $l            $l               
+	
+	$l     $l   $n$n$n$n                        $n$n$n$n$n $n$n$n$n  $n$n$n
+	$l $l   $l  $l          $l   $l  $l    $l     $l  $l          $l      $l $l      $l
+	$l  $l  $l  $l$n$n$n$n  $l   $l  $l    $l$n$n $l  $l$n$n$n$n  $l$n$n$n$l $l$n$n$n$l
+	$l   $l $l  $l          $l   $l  $l       $l     $l          $l      $l $l      $l
+	$l     $l  $l$n$n$n$n  $l$n $l$n$l       $l     $l$n$n$n$n  $l      $l $l      $l
+	"
+      echo -e "$s"
+      sleep 0.1
+      clear
+done
+done
+     
+
+
